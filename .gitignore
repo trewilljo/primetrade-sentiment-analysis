@@ -1,0 +1,5 @@
+data/trades_with_sentiment.csv
+raw_data/
+*.pyc
+__pycache__/
+.ipynb_checkpoints/
